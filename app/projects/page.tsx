@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import PageShell from "@/components/PageShell";
-import { PROJECTS } from "@/lib/content";
+import { PROJECTS, SITE } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Projects — AI, ML & Analytics Portfolio",
   description:
-    "Production AI and analytics projects by Aditya Sinha: dynamic pricing (-35% discount dependency), ML inventory placement (₹13Cr/month savings), LLM support agents (+14% NPS), incrementality testing, and executive dashboards.",
+    "Production AI and analytics projects by Aditya Sinha: dynamic pricing (-35% discount dependency), ML inventory placement ($1.5M/month savings), LLM support agents (+14% NPS), incrementality testing, and executive dashboards.",
   alternates: { canonical: "/projects" },
   openGraph: {
     title: "AI & Analytics Projects — Aditya Sinha",
     url: "/projects",
+    images: [SITE.ogImage],
   },
 };
 

@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
-import { BLOG_POSTS, EXPERIENCE, SITE, SKILLS } from "./content";
+import { BLOG_POSTS, SITE, SKILLS } from "./content";
 
 /** Keywords derived from LinkedIn profile — no invented terms. */
 export const SEO_KEYWORDS = [
   "Aditya Sinha",
+  "Airtel",
+  "Customer Lifecycle Management",
+  "CLM",
+  "Growth Analytics",
+  "Personalisation",
   "Revenue Operations",
   "Commercial Strategy",
   "GTM Strategy",
@@ -52,11 +57,15 @@ export function buildPersonJsonLd() {
       addressRegion: "Delhi",
       addressCountry: "IN",
     },
-    sameAs: [SITE.linkedin, SITE.url],
+    sameAs: [SITE.linkedin, SITE.github],
+    hasOccupation: {
+      "@type": "Occupation",
+      name: SITE.jobTitle,
+    },
     knowsAbout: SKILLS.flatMap((g) => g.skills),
     worksFor: {
       "@type": "Organization",
-      name: EXPERIENCE[0]?.company ?? "Careem",
+      name: SITE.employer,
     },
     alumniOf: [
       {
@@ -120,9 +129,9 @@ export function buildHomeMetadata(): Metadata {
       locale: "en_IN",
       images: [
         {
-          url: SITE.headshot,
-          width: 800,
-          height: 800,
+          url: SITE.ogImage,
+          width: 1200,
+          height: 630,
           alt: `${SITE.name} — ${SITE.jobTitle}`,
         },
       ],
@@ -131,7 +140,7 @@ export function buildHomeMetadata(): Metadata {
       card: "summary_large_image",
       title: SITE.title,
       description: SITE.description,
-      images: [SITE.headshot],
+      images: [SITE.ogImage],
     },
     robots: {
       index: true,

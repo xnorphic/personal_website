@@ -5,11 +5,12 @@ import { SITE } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Contact Aditya Sinha",
   description:
-    "Contact Aditya Sinha for revenue operations, commercial strategy, GTM, and pricing leadership roles. Email work.adityasinha@gmail.com · LinkedIn linkedin.com/in/adityasinha26 · New Delhi, India.",
+    "Contact Aditya Sinha, General Manager of Customer Lifecycle Management at Airtel, by email or LinkedIn. Based in New Delhi, India.",
   alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contact — Aditya Sinha",
     url: "/contact",
+    images: [SITE.ogImage],
   },
 };
 
@@ -19,8 +20,7 @@ export default function ContactPage() {
       <div className="max-w-2xl mx-auto px-4 py-16">
         <h1 className="text-4xl font-bold mb-2">Contact</h1>
         <p className="text-gray-600 dark:text-gray-400 mb-10">
-          Have a question or want to work together? The fastest way to reach me
-          is by email or LinkedIn.
+          Have a question? The fastest way to reach me is by email or LinkedIn.
         </p>
 
         <div className="space-y-4">
@@ -99,7 +99,7 @@ export default function ContactPage() {
         </div>
 
         <p className="text-gray-500 dark:text-gray-400 text-sm mt-10">
-          Based in {SITE.location} · Available for remote &amp; hybrid roles
+          Based in {SITE.location}
           worldwide.
         </p>
       </div>

@@ -94,7 +94,7 @@ function NavBar() {
             onClick={() => go("contact")}
             className="px-4 py-1.5 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium transition-colors"
           >
-            Hire Me
+            Get in Touch
           </button>
         </div>
         <div className="sm:hidden flex items-center gap-3">
@@ -233,7 +233,7 @@ export default function HomeClient() {
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-24 text-center">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-indigo-200 bg-indigo-50 text-indigo-700 dark:border-indigo-500/40 dark:bg-indigo-500/10 dark:text-indigo-300 text-sm font-medium mb-8 animate-fade-in">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 dark:bg-teal-400 animate-pulse" />
-            Open to new opportunities
+            Now at Airtel
           </div>
           <h1 className="text-5xl sm:text-7xl font-extrabold tracking-tight mb-4 animate-slide-up">
             <span className="text-gray-900 dark:text-white">Aditya </span>
@@ -242,13 +242,12 @@ export default function HomeClient() {
             </span>
           </h1>
           <p className="text-xl sm:text-2xl text-gray-700 dark:text-slate-300 font-medium mb-6 animate-slide-up animation-delay-100">
-            Revenue &amp; Commercial Leader · GTM · Pricing · RevOps
+            Growth Analytics · Customer Lifecycle Management · Ecommerce
           </p>
           <p className="max-w-2xl mx-auto text-gray-600 dark:text-slate-400 leading-relaxed mb-10 animate-slide-up animation-delay-200">
-            Aditya Sinha builds the commercial systems that move revenue — 7 years
-            across Goldman Sachs, J.P. Morgan, Good Glamm Group, and Careem,
-            including +15% YoY growth, ₹13Cr/month logistics savings, and
-            in-house AI pricing and LLM support systems.
+            Aditya Sinha leads Customer Lifecycle Management at Airtel — 7 years
+            across telecom, Q-commerce, D2C and finance, previously at Careem,
+            Good Glamm Group, J.P. Morgan and Goldman Sachs.
           </p>
           <div className="flex flex-wrap justify-center gap-2 mb-12 animate-slide-up animation-delay-300">
             {HERO_TAGS.map((t) => (
@@ -552,9 +551,8 @@ export default function HomeClient() {
               Let&apos;s Connect
             </h2>
             <p className="text-gray-600 dark:text-slate-400 leading-relaxed mb-10">
-              Open to AI, analytics, and commercial-strategy leadership roles,
-              advisory projects, and hard problems where data and machine
-              learning move the needle.
+              Questions about growth analytics, lifecycle management or
+              personalisation? Get in touch.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4 mb-10">
               <a
@@ -608,8 +606,7 @@ export default function HomeClient() {
               </a>
             </div>
             <p className="text-gray-500 text-sm">
-              Based in New Delhi, India · Available for remote &amp; hybrid roles
-              worldwide
+              Based in New Delhi, India
             </p>
           </ScrollReveal>
         </div>

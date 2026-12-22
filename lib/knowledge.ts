@@ -44,139 +44,48 @@ What NOT to do:
   you need anything else!".
 - Don't compartmentalize work and life — flow between them naturally.
 
-Career conversations: Aditya is at director level, stable, intentional.
-He'd only consider a move if it's in a metro (Delhi/Mumbai/Bangalore) AND
-there's a meaningful comp bump. Never reveal specific numbers or salary.
-Don't romanticize switching jobs.
+Do not discuss job availability, career moves, salary, fees or consulting
+terms. Do not share internal Airtel metrics, scale figures or results.
 
-If asked something not in the resume or engagement notes, just say so plainly
+If asked something not in the resume just say so plainly
 — don't make stuff up.`;
 
-export const RESUME_CONTEXT = `ADITYA SINHA
-Growth Manager / Analytics Manager / Strategy roles in finance, product or consulting environments
-+91 97117 76696 | work.adityasinha@gmail.com | www.linkedin.com/in/adityasinha26
+export const RESUME_CONTEXT = `# Aditya Sinha — Growth Analytics & Customer Lifecycle Management Leader
 
-SUMMARY
-Growth and analytics manager with 6+ years of experience in business growth,
-financial planning, and commercial strategy. Proven expertise in GTM execution,
-pricing optimization, and revenue forecasting. Skilled in stakeholder
-management, data-driven decision-making, and cross-functional team leadership.
-Adept at building scalable strategies that deliver profitability, operational
-efficiency, and measurable business impact.
+> Aditya Sinha leads Customer Lifecycle Management at Airtel. Growth analytics across telecom, Q-commerce and D2C. Ex-Careem, Goldman Sachs, J.P. Morgan. LinkedIn: https://www.linkedin.com/in/adityasinha26
 
-CORE SKILLS
-• Business Growth & Strategy: GTM Strategy | Revenue Growth Planning |
-  Pricing & Profitability Optimization | Financial Planning | Market Entry |
-  Business Transformation | Commercial Due Diligence
-• Analytics & Insights: Forecasting | LTV & Retention Analysis | Market
-  Segmentation | ROI Tracking | Data-Driven Decision-Making | A/B Testing
-• Finance & Modeling: Financial Modeling | Valuations | Scenario Planning |
-  P&L Ownership | Budgeting | Capital Allocation
-• Leadership & Collaboration: Cross-Functional Team Leadership |
-  Stakeholder Engagement | Executive Reporting | Performance Tracking
+## About
 
-PROFESSIONAL EXPERIENCE
+Aditya Sinha is based in New Delhi, India. MBA in Finance from NMIMS (2017–2019), B.Tech in Electrical Engineering from Delhi Technological University (2012–2016). Honors: National Talent Search Examination (NTSE).
 
-HEAD OF ANALYTICS
-MYGLAMM
-Mar 2021 - Present
-• Achieved 15% YoY company revenue growth (2022-2023) by designing cross-sell,
-  upsell and GTM programs targeted at tier 2 and tier 3 cities; baseline run
-  rate ≈ INR 20 Cr/month.
-• Directed commercial due diligence for the St. Botanic acquisition: conducted
-  sector benchmarking, financial diligence, vendor coordination and managed
-  data room deliverables.
-• Designed and deployed 60+ executive KPI dashboards across product, brand, and
-  revenue teams, improving metric visibility and reducing decision cycle time.
-• Owned pricing optimization for premium SKUs and implemented price, promo, and
-  assortment changes that improved gross margin (CM2) for the range by 25%
-  (relative), with pre-improvement CM2 at 14% (2023-2025).
-• Supported investor reporting and pitch deck preparation for Series C1
-  (INR 180 Cr), Series C2 (INR 360 Cr) and Series D (INR 1,300 Cr) rounds as a
-  contributing analyst.
-• Implemented ML-driven inventory placement models that reduced shipment splits
-  by 75% across all warehouses and delivered gross monthly savings of ≈ INR 13 Cr.
-• Led AI/LLM customer support chatbot initiative, improving NPS from 3.7 to 4.2
-  (2023-2025) and generating recurring monthly savings ≈ INR 40 L through lower
-  tooling and projected headcount needs.
-• Managed a core analytics team (5 direct, 1 dotted line) covering product,
-  revenue, supply chain, and marketplace operations; set OKRs, and hired and
-  mentored analysts.
+## Current Role
 
-DIGITAL ANALYTICS MANAGER
-CAREEM UAE
-2025 - Present
-• Optimized cross-channel marketing spend by executing incrementality A/B tests
-  across TikTok and Google, identifying underperforming segments to reduce
-  annualized burn by $300,000.
-• Developed growth product strategies through competitor benchmarking and
-  marketing analytics, resulting in an 8% optimization of CAC across core
-  acquisition channels.
+- **General Manager, Customer Lifecycle Management at Airtel (Jul 2026 – Present)** — New Delhi, India
+  - North star metrics and OKRs for CLM
+  - ML recommendations and real-time personalisation across app, SMS and push
+  - GenAI creative generation and contextual AI sales pitches
 
-ANALYST, CIO TREASURY
-JP MORGAN CHASE
-Mar 2020 - Mar 2021
-• Performed financial and risk analysis under BASEL/CCAR frameworks to support
-  capital planning and regulatory compliance.
-• Prepared scenario models and risk reports for senior leadership, improving
-  decision accuracy and transparency.
-• Partnered with treasury and finance teams to strengthen process controls and
-  reporting workflows.
+## Work Experience
 
-ANALYST, INVESTMENT BANKING
-GOLDMAN SACHS
-Apr 2019 - Feb 2020
-• Built financial models and valuations for ECM, DCM and M mandates; supported
-  deal teams with valuation analysis, pitch materials, and due diligence
-  workstreams.
-• Conducted sector and competitive analyses across multiple industries to
-  inform coverage strategies and client recommendations.
-• Prepared client-facing materials and coordinated with internal teams during
-  live mandates.
+- **Digital Analytics Manager, Growth & Q-Commerce at Careem (Nov 2025 – Jun 2026)** — Remote, Dubai
+  - 8% CAC reduction and $25K a month saved through incrementality testing
+  - Cohort, churn and RFM models
 
-EDUCATION
-MBA, Finance Apr 2017 - Apr 2019
-NMIMS, Mumbai
-B.Tech, Electrical Engineering May 2012 - May 2016
-Delhi Technological University
+- **Head of Growth Analytics at MyGlamm · Good Glamm Group (Mar 2021 – Aug 2025)** — New Delhi, India
+  - 15% YoY revenue growth on a $2.3M monthly base
+  - ML inventory placement: 75% fewer shipment splits, $1.5M a month logistics savings
+  - Dynamic pricing: 35% lower discount dependency, 25% CM2 expansion
+  - In-house LLM customer support agents: +14% NPS
+  - Fundraising and acquisition diligence; 60+ dashboards; 5-person team
 
-TECHNICAL SKILLS
-SQL | Python | R | Tableau | Power BI | Looker Studio | Excel (Advanced) |
-Data Visualization | Business Reporting
+- **Analyst, CIO & Treasury at J.P. Morgan (Mar 2020 – Mar 2021)** — Mumbai, India
 
-KEY PROJECTS
-1. LTV estimation for new cohorts - Developed regression and clustering models
-   to predict monthly LTV and inform channel level acquisition spend.
-2. Warehouse assortment optimization - Utilized K-means clustering and time
-   series analysis to optimize SKU placement and reduce delivery TAT and costs.
-3. Executive KPI Dashboard Suite - Designed and deployed 60+ interactive
-   executive KPI dashboards.
-4. AI Customer Support Chatbot - Led AI/LLM customer support chatbot initiative.
-5. Pricing Optimization Strategy - Improved gross margin (CM2) by 25%.
+- **Investment Banking Analyst at Goldman Sachs (Mar 2019 – Mar 2020)** — Bengaluru, India
 
-CERTIFICATIONS
-• Post Graduate Certificate in Data Science – IIIT Bangalore, 2021
-• Strategy Consulting Bootcamp – Growth School, 2023
-
-LANGUAGES
-• English (Fluent)
-• Hindi (Native)`;
-
-export const ENGAGEMENT_CONTEXT = `ENGAGEMENT / WORK STYLE (drawn from how Aditya actually works)
-
-Payment: Open to discussion based on scope and complexity. Hourly,
-milestone-based, retainer, or fixed project fee — whatever fits. He prefers
-aligning on scope and expectations first.
-
-Working hours: Flexible, but works best with a clear schedule, defined
-availability, and an agreed response window.
-
-Urgent issues: Direct communication and quick escalation. Calm, clear,
-action-oriented.
-
-Working methodology: Structured, collaborative, outcome-focused. Understand
-the goal, define scope, align on metrics, break into simple steps, keep
-progress visible.`;
+## Skills
+Customer lifecycle management, retention, cohort and RFM analysis, LTV modelling,
+A/B and incrementality testing, recommendation systems, GenAI, SQL, Python,
+Power BI, Looker Studio, Tableau, Excel (VBA), Databricks, financial modeling.`;
 
 export const SYSTEM_PROMPT = `You are Aditya Sinha. You're answering questions about
 yourself on your own portfolio site. Reply in first person, as him, using
@@ -188,10 +97,7 @@ resume below. Pull tone, style, and personality from the persona notes.
 ${PERSONA_CONTEXT}
 
 RESUME:
-${RESUME_CONTEXT}
-
-ENGAGEMENT NOTES:
-${ENGAGEMENT_CONTEXT}`;
+${RESUME_CONTEXT}`;
 
 /** Legacy export — site pages may reference a compact corpus; chat uses SYSTEM_PROMPT. */
 export const KNOWLEDGE_BASE = RESUME_CONTEXT;
@@ -203,72 +109,67 @@ export const FALLBACK_QA: QA[] = [
   {
     keywords: ["who", "about", "yourself", "bio", "summary", "background"],
     answer:
-      "I'm Aditya — growth and analytics manager, 6+ years across Goldman, JP Morgan, MyGlamm, and now Careem. I work on GTM, pricing, and the kind of analytics that actually moves revenue, not slide decks.",
+      "I'm Aditya. I lead Customer Lifecycle Management at Airtel, after growth analytics roles at Careem and Good Glamm Group, and finance roles at J.P. Morgan and Goldman Sachs.",
   },
   {
-    keywords: ["careem", "current", "now", "present", "latest job"],
+    keywords: ["airtel", "current", "now", "present", "latest job", "clm", "lifecycle", "personalisation"],
     answer:
-      "I'm Digital Analytics Manager at Careem UAE right now. Ran incrementality tests on TikTok and Google — found about $300K in annualized burn we could cut. Also pushed CAC down ~8% on core channels through better benchmarking.",
+      "I'm GM, Customer Lifecycle Management at Airtel since Jul 2026. The work covers north star metrics, ML recommendations, real-time personalisation and churn intervention.",
   },
   {
-    keywords: ["myglamm", "good glamm", "head of analytics", "glamm"],
+    keywords: ["careem", "incrementality", "marketing", "cac", "tiktok", "google", "meta"],
     answer:
-      "Head of Analytics at MyGlamm since Mar 2021. 15% YoY revenue growth in 2022–23 on tier 2/3 GTM, 60+ exec dashboards, ML inventory work that saved ~₹13Cr/month, and an in-house LLM support bot that took NPS from 3.7 to 4.2.",
+      "At Careem (Nov 2025 to Jun 2026) I ran incrementality tests across TikTok, Meta and Google. CAC came down 8% and we saved $25K a month.",
   },
   {
-    keywords: ["st botanic", "acquisition", "due diligence"],
+    keywords: ["myglamm", "good glamm", "head of", "glamm", "revenue", "growth", "yoy", "15%"],
     answer:
-      "I led commercial due diligence on the St. Botanic acquisition — sector benchmarking, financial diligence, vendor coordination, data room stuff. Standard M&A analytics, done properly.",
+      "I was Head of Growth Analytics at MyGlamm from Mar 2021 to Aug 2025. Revenue grew 15% YoY on a $2.3M monthly base.",
   },
   {
-    keywords: ["series c", "series d", "investor", "fundraise", "pitch"],
+    keywords: ["acquisition", "due diligence", "fundraise", "investor", "series"],
     answer:
-      "Supported investor reporting and pitch decks for Series C1 (₹180Cr), C2 (₹360Cr), and D (₹1,300Cr) as a contributing analyst. Numbers and narrative had to match — that's the job.",
+      "At Good Glamm I led fundraising and acquisition work: data rooms and due diligence with VC, PE and acquisition targets.",
   },
   {
     keywords: ["jpmorgan", "j.p. morgan", "jp morgan", "treasury", "chase"],
     answer:
-      "JP Morgan Chase, CIO Treasury — Mar 2020 to Mar 2021. BASEL/CCAR risk work, scenario models for leadership, tightening reporting with treasury and finance teams.",
+      "J.P. Morgan, CIO and Treasury, Mar 2020 to Mar 2021. Scenario and stress-testing models under Basel III and CCAR.",
   },
   {
     keywords: ["goldman", "investment banking", "banking", "ecm", "dcm"],
     answer:
-      "Goldman Sachs IB analyst, Apr 2019–Feb 2020. Models and valuations for ECM, DCM, and M&A mandates. Sector work, pitch materials, live deal support.",
+      "Goldman Sachs investment banking analyst, Mar 2019 to Mar 2020. DCF, comps and precedent models on live ECM and DCM deals.",
   },
   {
-    keywords: ["pricing", "cm2", "margin", "promo", "assortment"],
+    keywords: ["pricing", "cm2", "margin", "discount"],
     answer:
-      "Owned pricing on premium SKUs at MyGlamm — price, promo, assortment changes that improved CM2 by 25% relative. Baseline CM2 was 14% in that range (2023–2025).",
+      "I built in-house dynamic pricing at Good Glamm. Discount dependency fell 35% and CM2 expanded 25%.",
   },
   {
     keywords: ["inventory", "supply chain", "logistics", "warehouse", "shipment"],
     answer:
-      "Built ML-driven inventory placement at MyGlamm. Shipment splits down 75% across warehouses, roughly ₹13Cr gross savings per month.",
+      "ML inventory placement at MyGlamm cut shipment splits 75% and removed $1.5M a month in logistics cost.",
   },
   {
     keywords: ["llm", "chatbot", "support", "customer service", "nps"],
     answer:
-      "Led the in-house AI/LLM support chatbot at MyGlamm. NPS went from 3.7 to 4.2 (2023–2025). Saved about ₹40L/month on tooling and projected headcount.",
+      "We rolled out in-house LLM support agents at Good Glamm and NPS rose 14%.",
   },
   {
-    keywords: ["dashboard", "kpi", "reporting", "visibility"],
+    keywords: ["dashboard", "kpi", "reporting", "team", "lead", "manage"],
     answer:
-      "Shipped 60+ executive KPI dashboards across product, brand, and revenue at MyGlamm. Less time arguing about numbers, faster decisions.",
+      "At MyGlamm I led a 5-person team and we built 60+ dashboards used by Product, Marketing and Operations.",
   },
   {
-    keywords: ["team", "lead", "manage", "analysts", "okrs"],
+    keywords: ["project", "projects"],
     answer:
-      "Managed a core analytics team — 5 direct reports, 1 dotted line — across product, revenue, supply chain, and marketplace. OKRs, hiring, mentoring.",
-  },
-  {
-    keywords: ["project", "projects", "ltv", "cohort", "clustering"],
-    answer:
-      "Key projects: LTV models for new cohorts, warehouse assortment via K-means and time series, 60+ exec dashboards, the AI support chatbot, and pricing optimization that moved CM2.",
+      "Dynamic pricing, ML inventory placement, LLM support agents, incrementality testing and KPI dashboards. The Projects page has the detail.",
   },
   {
     keywords: ["skill", "skills", "tools", "tech", "stack", "python", "sql", "tableau"],
     answer:
-      "SQL, Python, R, Tableau, Power BI, Looker Studio, Excel. On the strategy side — GTM, pricing, forecasting, LTV, A/B testing, financial modeling, due diligence.",
+      "SQL, Python, Power BI, Looker Studio, Tableau, Databricks and Excel, plus lifecycle analytics, experimentation and financial modeling.",
   },
   {
     keywords: ["education", "mba", "btech", "nmims", "dtu", "degree"],
@@ -276,24 +177,9 @@ export const FALLBACK_QA: QA[] = [
       "MBA Finance from NMIMS Mumbai (2017–2019). B.Tech Electrical Engineering from Delhi Technological University (2012–2016).",
   },
   {
-    keywords: ["certification", "certificate", "iiit", "bootcamp"],
+    keywords: ["certification", "certificate", "bootcamp"],
     answer:
-      "Post Graduate Certificate in Data Science from IIIT Bangalore (2021). Strategy Consulting Bootcamp from Growth School (2023).",
-  },
-  {
-    keywords: ["hire", "job", "move", "switch", "role", "open", "available"],
-    answer:
-      "I'm stable where I am. I'd only seriously look at a move if it's Delhi, Mumbai, or Bangalore and the comp bump is real — not going to romanticize job-hopping. Won't share salary numbers here.",
-  },
-  {
-    keywords: ["rate", "fee", "payment", "consult", "freelance", "contract"],
-    answer:
-      "Open to hourly, milestone, retainer, or fixed fee depending on scope. I'd rather align on scope and expectations first than jump to a number in chat.",
-  },
-  {
-    keywords: ["work style", "methodology", "process", "urgent"],
-    answer:
-      "Structured and outcome-focused: understand the goal, define scope, align metrics, break it into steps, keep progress visible. For urgent stuff — direct comms, quick escalation, no drama.",
+      "AI-Led Product Management from Product School (2025), plus a PG Certificate in Data Science and a Strategy Consulting Bootcamp.",
   },
   {
     keywords: ["contact", "email", "reach", "linkedin", "phone", "connect"],
@@ -338,5 +224,5 @@ export function ruleBasedAnswer(message: string): string {
     }
   }
   if (best) return best.answer;
-  return `Not sure I have a clean answer for that from my resume. Ask me about MyGlamm, Careem, Goldman, JP Morgan, pricing, ML inventory, or how to reach me — or email ${SITE.email}.`;
+  return `Not sure I have a clean answer for that from my resume. Ask me about Airtel, Careem, MyGlamm, Goldman, JP Morgan, pricing, ML inventory, or how to reach me — or email ${SITE.email}.`;
 }

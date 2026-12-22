@@ -1,47 +1,42 @@
-# Aditya Sinha — Revenue & Commercial Leader | GTM, Pricing & AI Analytics
+# Aditya Sinha — Growth Analytics & Customer Lifecycle Management Leader
 
-> Aditya Sinha is a revenue and commercial leader with 7 years across Goldman Sachs, J.P. Morgan, Good Glamm Group, and Careem. LinkedIn: https://www.linkedin.com/in/adityasinha26
+> Aditya Sinha leads Customer Lifecycle Management at Airtel. Growth analytics across telecom, Q-commerce and D2C. Ex-Careem, Goldman Sachs, J.P. Morgan. LinkedIn: https://www.linkedin.com/in/adityasinha26
 
 ## About
 
-Aditya Sinha is based in New Delhi, India. He started at Goldman Sachs on M&A transactions and now builds GTM, pricing, and AI-led commercial systems. MBA in Finance from NMIMS (2017–2019), B.Tech in Electrical Engineering from Delhi Technological University / Delhi College of Engineering (2012–2016). Honors: National Talent Search Examination (NTSE).
-
-LinkedIn headline: Revenue & Commercial Leader | GTM Strategy · Pricing · RevOps | Ex-Goldman Sachs · JP Morgan | 13Cr/mo Savings · +15% Revenue Growth | NMIMS, DTU
+Aditya Sinha is based in New Delhi, India. MBA in Finance from NMIMS (2017–2019), B.Tech in Electrical Engineering from Delhi Technological University (2012–2016). Honors: National Talent Search Examination (NTSE).
 
 ## Current Role
 
-- **Digital Analytics Manager at Careem (Nov 2025 – Present)** — United Arab Emirates
-  - Incrementality A/B tests across TikTok, Meta, and Google with potential annualized burn reduction of USD 100,000
-  - Growth product strategies via competitor benchmarking and marketing analytics
-  - AI-led creative intelligence layer roadmap for competitor ads benchmarking
+- **General Manager, Customer Lifecycle Management at Airtel (Jul 2026 – Present)** — New Delhi, India
+  - North star metrics and OKRs for CLM
+  - ML recommendations and real-time personalisation across app, SMS and push
+  - GenAI creative generation and contextual AI sales pitches
 
 ## Work Experience
 
-- **Head of Analytics at MyGlamm · Good Glamm Group (Feb 2022 – Apr 2026)** — New Delhi, India
-  - PE-backed D2C roll-up scaled to 1,000Cr+ GMV (Accel, Prosus, Warburg Pincus)
-  - +15% YoY revenue growth via GTM redesign, pricing experiments, funnel optimization
-  - In-house dynamic pricing: -35% discount dependency, +25% CM2 expansion
-  - ML inventory placement: -75% shipment splits, ₹13Cr/month logistics savings, zero added headcount
+- **Digital Analytics Manager, Growth & Q-Commerce at Careem (Nov 2025 – Jun 2026)** — Remote, Dubai
+  - 8% CAC reduction and $25K a month saved through incrementality testing
+  - Cohort, churn and RFM models
+
+- **Head of Growth Analytics at MyGlamm · Good Glamm Group (Mar 2021 – Aug 2025)** — New Delhi, India
+  - 15% YoY revenue growth on a $2.3M monthly base
+  - ML inventory placement: 75% fewer shipment splits, $1.5M a month logistics savings
+  - Dynamic pricing: 35% lower discount dependency, 25% CM2 expansion
   - In-house LLM customer support agents: +14% NPS
-  - 40+ custom dashboards for leadership
-  - Promoted from Business Analyst in less than a year
+  - Fundraising and acquisition diligence; 60+ dashboards; 5-person team
 
-- **Business Analyst at MyGlamm · Good Glamm Group (Mar 2021 – Feb 2022)** — New Delhi, India
-  - In-house dynamic MIS for pricing, discounting, and GMV optimization
-  - Supported 10+ acquisitions (800Cr+ deal value) with VC/PE teams
-  - Due diligence, brand integration, cross-platform synergies
+- **Analyst, CIO & Treasury at J.P. Morgan (Mar 2020 – Mar 2021)** — Mumbai, India
 
-- **Analyst — CIO & Treasury at J.P. Morgan (Mar 2020 – Mar 2021)** — Mumbai, India
-
-- **Investment Banking Analyst at Goldman Sachs (Apr 2019 – Feb 2020)** — Bengaluru / New York
-  - 75+ investor materials per quarter; automated deal reporting (~40% faster reconciliation)
+- **Investment Banking Analyst at Goldman Sachs (Mar 2019 – Mar 2020)** — Bengaluru, India
 
 ## Key Skills
 
-Pricing Strategy, Commercial Planning, Product Analysis, Applied AI, Machine Learning, LLM Applications, SQL, Python, GTM Strategy, Revenue Operations, Financial Modeling, M&A, Due Diligence
+Customer Lifecycle Management, Growth Analytics, Personalisation, Pricing Strategy, Commercial Planning, Product Analysis, Applied AI, Machine Learning, LLM Applications, SQL, Python, GTM Strategy, Revenue Operations, Financial Modeling, M&A, Due Diligence
 
 ## Certifications
 
+- AI-Led Product Management (Product School, 2025)
 - Artificial Intelligence Micro-Certification (AIC)™
 - Post Graduate Certificate in Data Science
 - Product Launches Micro-Certification (PRLC)
@@ -51,11 +46,11 @@ Pricing Strategy, Commercial Planning, Product Analysis, Applied AI, Machine Lea
 ## Featured Projects
 
 - AI-Driven Dynamic Pricing Engine — -35% discount dependency, +25% CM2
-- ML-Driven Inventory Placement — -75% shipment splits, ₹13Cr/month savings
+- ML-Driven Inventory Placement — -75% shipment splits, $1.5M/month savings
 - In-House LLM Customer Support Agents — +14% NPS
 - AI Creative Intelligence Layer — Careem competitor ad benchmarking
-- Marketing Incrementality Testing — USD 100K potential annual savings
-- Executive Analytics & KPI Suite — 40+ dashboards
+- Marketing Incrementality Testing — $25K a month saved
+- Executive Analytics & KPI Suite — 60+ dashboards
 
 ## Writing (Blog)
 

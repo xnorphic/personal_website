@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Aditya Sinha — AI, Analytics & Commercial Strategy",
+    name: "Aditya Sinha — Growth Analytics & CLM",
     short_name: "Aditya Sinha",
     description:
-      "Personal site of Aditya Sinha, AI, analytics and commercial strategy leader.",
+      "Personal site of Aditya Sinha, growth analytics and customer lifecycle management leader.",
     start_url: "/",
     display: "standalone",
     background_color: "#f3f2f8",

@@ -12,14 +12,14 @@ export const FAQ_TABS: FaqTab[] = [
       "What does Aditya do?",
       "What's his background?",
       "Where is he based?",
-      "Is he open to new roles?",
+      "What does he do at Airtel?",
     ],
   },
   {
     id: "experience",
     label: "Experience",
     questions: [
-      "What's his current role at Careem?",
+      "What did he do at Careem?",
       "Tell me about Good Glamm Group",
       "Goldman Sachs & J.P. Morgan roles?",
       "How many years of experience?",
@@ -42,7 +42,6 @@ export const FAQ_TABS: FaqTab[] = [
       "How can I reach him?",
       "What's his email?",
       "LinkedIn profile?",
-      "Can I hire him?",
     ],
   },
 ];

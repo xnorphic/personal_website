@@ -6,28 +6,29 @@ import { ACADEMIC_PROJECTS } from "./academic-projects";
 export const SITE = {
   name: "Aditya Sinha",
   url: "https://www.adityasinha.xyz",
-  title:
-    "Aditya Sinha — Revenue & Commercial Leader | GTM, Pricing & AI Analytics",
-  jobTitle: "Revenue & Commercial Leader",
-  linkedinHeadline:
-    "Revenue & Commercial Leader | GTM Strategy · Pricing · RevOps | Ex-Goldman Sachs · JP Morgan | 13Cr/mo Savings · +15% Revenue Growth | NMIMS, DTU",
+  title: "Aditya Sinha | Growth Analytics & CLM Leader at Airtel",
+  jobTitle: "General Manager, Customer Lifecycle Management",
+  employer: "Airtel",
+  headline: "Growth Analytics & Customer Lifecycle Management Leader",
   description:
-    "Aditya Sinha is a revenue and commercial leader with 7 years across Goldman Sachs, J.P. Morgan, Good Glamm Group, and Careem. He builds GTM, pricing, and AI-led systems that move revenue — including +15% YoY growth, ₹13Cr/month logistics savings, and 35% lower discount dependency. MBA (NMIMS), B.Tech (DTU). Based in New Delhi.",
+    "Aditya Sinha leads Customer Lifecycle Management at Airtel. Growth analytics across telecom, Q-commerce and D2C. Ex-Careem, Goldman Sachs, J.P. Morgan.",
   email: "work.adityasinha@gmail.com",
   phone: "+91-9711776696",
   linkedin: "https://www.linkedin.com/in/adityasinha26",
   location: "New Delhi, India",
   headshot: "/headshot-on-white.png",
+  ogImage: "/og-image.png",
+  github: "https://github.com/xnorphic",
   cv: "/aditya-cv.pdf",
 } as const;
 
 export const HERO_TAGS = [
-  "Applied AI & Machine Learning",
-  "LLM Applications",
-  "AI-Driven Pricing",
-  "GTM Strategy",
-  "Revenue Operations",
-  "Data Analytics",
+  "Customer Lifecycle Management",
+  "Growth Analytics",
+  "Personalisation",
+  "Recommendation Systems",
+  "Incrementality Testing",
+  "GenAI & ML",
   "Financial Modeling",
   "SQL & Python",
 ];
@@ -35,8 +36,8 @@ export const HERO_TAGS = [
 export const STATS = [
   { value: "7+", label: "Years Experience" },
   { value: "+15%", label: "YoY Revenue Growth" },
-  { value: "₹13Cr", label: "Monthly Savings (ML)" },
-  { value: "40+", label: "Dashboards Built" },
+  { value: "$1.5M", label: "Monthly Logistics Savings" },
+  { value: "60+", label: "Dashboards Built" },
 ];
 
 export type ExperienceDetail = { heading: string; points: string[] };
@@ -53,77 +54,67 @@ export type Experience = {
 
 export const EXPERIENCE: Experience[] = [
   {
+    id: "airtel",
+    title: "General Manager – Customer Lifecycle Management",
+    company: "Airtel",
+    period: "Jul 2026 – Present",
+    location: "New Delhi, India",
+    summary:
+      "Leading Customer Lifecycle Management: north star metrics, ML recommendations, real-time personalisation and churn intervention.",
+    tags: ["CLM", "Personalisation", "Machine Learning", "GenAI"],
+    details: [
+      {
+        heading: "Lifecycle Strategy & Personalisation",
+        points: [
+          "Set north star metrics and OKRs across the CLM function, with activation and engagement as primary signals.",
+          "Built an ML recommendation system that surfaces next-best offers, content and plan upgrades.",
+          "Built an ML and real-time behavioural signal pipeline for individualised content, offers and communication across app, SMS and push.",
+          "Run GenAI-powered multivariate creative generation across push, SMS and in-app.",
+          "Built contextual AI sales pitches from usage patterns, tenure and segment for model-driven, real-time outreach.",
+        ],
+      },
+    ],
+  },
+  {
     id: "careem",
-    title: "Digital Analytics Manager",
-    company: "Careem",
-    period: "Nov 2025 – Present",
-    location: "Remote · United Arab Emirates",
+    title: "Digital Analytics Manager – Growth & Q-Commerce",
+    company: "Careem (Uber Group)",
+    period: "Nov 2025 – Jun 2026",
+    location: "Remote · Dubai, UAE",
     summary:
-      "Driving marketing efficiency and AI-led growth strategy — using incrementality testing and automated AI pipelines to cut acquisition costs and benchmark the competition.",
-    tags: ["Applied AI", "Analytics", "A/B Testing", "Growth"],
+      "Marketing efficiency and lifecycle analytics for growth and Q-commerce, using incrementality testing, churn models and RFM segmentation.",
+    tags: ["Incrementality", "Retention", "RFM", "Growth"],
     details: [
       {
-        heading: "Marketing Efficiency & AI-Led Growth",
+        heading: "Marketing Efficiency & Lifecycle Analytics",
         points: [
-          "Optimized cross-channel marketing spend by running incrementality A/B tests across TikTok, Meta, and Google, with a potential annualized burn reduction of USD 100,000.",
-          "Developed growth product strategies through competitor benchmarking and marketing analytics.",
-          "Led a cross-functional team to build a roadmap for an AI-led creative intelligence layer — automated pipelines that benchmark competitor ads and surface data insights.",
+          "Cut customer acquisition cost by 8% and saved $25K a month through incrementality tests across TikTok, Meta and Google, restructuring the channel mix without volume loss.",
+          "Built cohort tracking and churn prediction models for Q-commerce verticals across UAE and KSA that fed CLM re-engagement campaigns.",
+          "Lifted LTV in targeted cohorts using RFM segmentation and model-driven lifecycle triggers.",
+          "Led a cross-functional team to build a roadmap for an AI-led creative intelligence layer that benchmarks competitor ads.",
         ],
       },
     ],
   },
   {
-    id: "myglamm-head",
-    title: "Head of Analytics",
+    id: "myglamm",
+    title: "Head of Growth Analytics",
     company: "MyGlamm · Good Glamm Group",
-    period: "Feb 2022 – Apr 2026",
+    period: "Mar 2021 – Aug 2025",
     location: "New Delhi, India",
     summary:
-      "Owned GTM and analytics for a PE-backed D2C roll-up that scaled to 1,000Cr+ GMV (Accel, Prosus, Warburg Pincus). Promoted from Business Analyst in less than a year. Role concluded following the company's strategic wind-down.",
-    tags: [
-      "Applied AI",
-      "Machine Learning",
-      "Pricing Strategy",
-      "Growth",
-      "D2C",
-      "Analytics",
-    ],
+      "Owned the full-funnel analytics stack, from attribution through LTV, for a $1.2Bn PE-backed D2C beauty marketplace (Accel, Prosus, Warburg Pincus).",
+    tags: ["Growth", "Pricing", "Machine Learning", "M&A", "D2C"],
     details: [
       {
-        heading: "Revenue Growth & AI-Driven Pricing",
+        heading: "Growth, Pricing & Operations",
         points: [
-          "Owned the GTM redesign that delivered +15% YoY top-line revenue growth across a 1,000Cr+ GMV D2C business, leading pricing experiments, funnel optimization, and upsell/cross-sell strategy end to end.",
-          "Designed and deployed a dynamic pricing system — built in-house, no third-party vendor — that cut discount dependency by 35% and expanded contribution margin (CM2) by 25% via SKU repricing and assortment restructuring.",
-        ],
-      },
-      {
-        heading: "Machine Learning & AI Operations",
-        points: [
-          "Redesigned multi-warehouse inventory placement with ML-driven guardrails, cutting shipment splits 75% and saving ₹13Cr/month in logistics costs with zero additional headcount.",
-          "Rolled out in-house AI-powered customer service agents that lifted NPS by 14% while improving service turnaround.",
-          "Delivered 40+ custom dashboards across revenue, user, social, and product analytics, giving leadership real-time visibility.",
-          "Led a team of data analysts across revenue, user, social media, and product analytics.",
-        ],
-      },
-    ],
-  },
-  {
-    id: "myglamm-ba",
-    title: "Business Analyst",
-    company: "MyGlamm · Good Glamm Group",
-    period: "Mar 2021 – Feb 2022",
-    location: "New Delhi, India",
-    summary:
-      "Member of the Growth team on a PE-backed D2C roll-up — building in-house MIS, supporting acquisitions, and commercial ventures.",
-    tags: ["Growth", "Analytics", "M&A", "D2C"],
-    details: [
-      {
-        heading: "Growth & Commercial Analytics",
-        points: [
-          "Built an in-house dynamic MIS to monitor daily data and optimize pricing, discounting, and order gamification to maximize GMV and post-discount revenues.",
-          "Supported due diligence for acquisitions, integration of new brands, and development of cross-platform synergies.",
-          "Supported 10+ acquisitions (800Cr+ deal value) alongside VC/PE teams — deal structuring, due diligence, and integration.",
-          "Handled multiple assignments for in-house and external commercial ventures.",
+          "Drove 15% YoY revenue growth on a $2.3M monthly base and reported north star progress to the C-suite weekly.",
+          "Built ML inventory placement and demand forecasting models in Python and SQL, cutting shipment splits 75% and removing $1.5M a month in logistics cost.",
+          "Built an in-house dynamic pricing system that cut discount dependency by 35% and expanded contribution margin (CM2) by 25%.",
+          "Rolled out in-house AI-powered customer service agents that lifted NPS by 14%.",
+          "Led fundraising and acquisitions work: data rooms and investor due diligence across VCs, PE firms and acquisition targets, including 10+ acquisitions (800Cr+ deal value).",
+          "Led a 5-person team of analysts, PMs and data scientists; built 60+ dashboards used daily by Product, Marketing and Operations.",
         ],
       },
     ],
@@ -143,6 +134,7 @@ export const EXPERIENCE: Experience[] = [
         points: [
           "Conducted daily assessments of capital movements and macroeconomic trends, aligning insights with U.S. Federal Reserve policy.",
           "Reviewed and validated internal compliance models during quantitative-easing cycles, ensuring regulatory alignment and mitigating risk.",
+          "Built macroeconomic scenario and stress-testing models under Basel III / CCAR that fed firmwide capital allocation decisions.",
           "Drafted high-impact memos and regulatory briefings for senior leadership and streamlined documentation standards across teams.",
         ],
       },
@@ -152,8 +144,8 @@ export const EXPERIENCE: Experience[] = [
     id: "goldman",
     title: "Investment Banking Analyst",
     company: "Goldman Sachs",
-    period: "Apr 2019 – Feb 2020",
-    location: "Bengaluru, India / New York",
+    period: "Mar 2019 – Mar 2020",
+    location: "Bengaluru, India",
     summary:
       "Supported live M&A and capital-markets mandates with sector-level investment analysis, commercial due diligence, and client materials.",
     tags: ["Finance", "Valuation", "M&A", "Investment Banking"],
@@ -161,6 +153,7 @@ export const EXPERIENCE: Experience[] = [
       {
         heading: "M&A Analysis & Due Diligence",
         points: [
+          "Built DCF, trading comparable and precedent transaction models for live ECM and DCM deals; authored pitchbooks and management presentations.",
           "Conducted sector-level investment analysis used directly in live deal recommendations across Goldman's IB coverage.",
           "Built commercial due-diligence frameworks and contributed to 75+ investor materials per quarter across M&A, fundraising, and strategic advisory mandates.",
           "Automated data-validation workflows across deal reporting, cutting manual reconciliation time by ~40% and improving model accuracy.",
@@ -221,7 +214,7 @@ export const PROJECTS: Project[] = [
   {
     title: "ML-Driven Inventory Placement",
     description:
-      "Redesigned multi-warehouse inventory placement using machine-learning guardrails, cutting shipment splits by 75% and saving ₹13Cr per month in logistics costs with zero additional headcount.",
+      "Redesigned multi-warehouse inventory placement using machine-learning guardrails, cutting shipment splits by 75% and removing $1.5M a month in logistics costs with zero additional headcount.",
     tags: ["Machine Learning", "Operations", "Supply Chain"],
     accent: "pink",
     slug: "ml-inventory-placement",
@@ -245,7 +238,7 @@ export const PROJECTS: Project[] = [
   {
     title: "Marketing Incrementality Testing",
     description:
-      "Designed incrementality A/B tests across TikTok, Meta, and Google to measure true marketing lift, identifying a potential annualized burn reduction of USD 100,000.",
+      "Designed incrementality A/B tests across TikTok, Meta, and Google to measure true marketing lift, saving $25K a month.",
     tags: ["Experimentation", "A/B Testing", "Analytics"],
     accent: "pink",
     slug: "incrementality-testing",
@@ -253,7 +246,7 @@ export const PROJECTS: Project[] = [
   {
     title: "Executive Analytics & KPI Suite",
     description:
-      "Delivered 40+ custom dashboards across revenue, user, social, and product analytics, giving leadership real-time visibility and a single source of truth for decision-making.",
+      "Delivered 60+ dashboards across revenue, user, social, and product analytics, giving leadership real-time visibility and a single source of truth for decision-making.",
     tags: ["Data Analytics", "SQL", "BI Dashboards"],
     accent: "teal",
     slug: "executive-analytics-suite",
@@ -263,6 +256,18 @@ export const PROJECTS: Project[] = [
 export type SkillGroup = { label: string; skills: string[] };
 
 export const SKILLS: SkillGroup[] = [
+  {
+    label: "Growth & Lifecycle",
+    skills: [
+      "Customer Lifecycle Management",
+      "Retention & Churn Reduction",
+      "Cohort Analysis",
+      "RFM Segmentation",
+      "LTV Modelling",
+      "A/B Experimentation",
+      "Attribution Modelling",
+    ],
+  },
   {
     label: "AI & Machine Learning",
     skills: [
@@ -276,7 +281,7 @@ export const SKILLS: SkillGroup[] = [
   },
   {
     label: "Analytics Tools",
-    skills: ["SQL", "Python", "Tableau", "Looker", "BigQuery", "Excel/Sheets"],
+    skills: ["SQL", "Python", "Tableau", "Looker Studio", "Power BI", "Mixpanel", "Amplitude", "Databricks", "BigQuery", "Excel/Sheets"],
   },
   {
     label: "Commercial & Growth",
@@ -302,6 +307,7 @@ export const SKILLS: SkillGroup[] = [
   {
     label: "Certifications",
     skills: [
+      "AI-Led Product Management (Product School, 2025)",
       "AI Micro-Certification (AIC)™",
       "PG Certificate in Data Science",
       "Product Launches (PRLC)",
@@ -382,13 +388,13 @@ Generative AI is most valuable when it is pointed at a high-frequency, high-fric
   },
   {
     slug: "machine-learning-supply-chain",
-    title: "Using Machine Learning to Cut Logistics Costs by ₹13 Crore a Month",
+    title: "Using Machine Learning to Cut Logistics Costs by $1.5M a Month",
     date: "2026-03-12",
     summary:
       "A practical look at how ML-driven inventory placement reduced shipment splits by 75% across a multi-warehouse network — with zero additional headcount.",
     tags: ["Machine Learning", "AI", "Supply Chain", "Analytics"],
     author: "Aditya Sinha",
-    content: `When an order ships in three boxes from three warehouses instead of one box from one, the customer waits longer and the company pays more. Multiply that across a 1,000Cr+ GMV D2C operation and "shipment splits" stops being an operational footnote and becomes a multi-crore monthly leak.
+    content: `When an order ships in three boxes from three warehouses instead of one box from one, the customer waits longer and the company pays more. Multiply that across a large D2C operation and "shipment splits" stops being an operational footnote and becomes a million-dollar monthly leak.
 
 ## Framing it as a prediction problem
 
@@ -399,7 +405,7 @@ We reframed inventory placement as a machine-learning problem. The model learned
 ## What changed
 
 - **75% reduction in shipment splits** — far more orders fulfilled from a single warehouse.
-- **₹13 Crore per month in logistics savings.**
+- **$1.5M a month in logistics savings.**
 - **Zero additional headcount** — the system replaced manual judgement, it did not add to it.
 
 ## Why it worked
@@ -411,10 +417,10 @@ AI projects in operations fail when the model is technically impressive but oper
   {
     slug: "incrementality-testing-marketing-spend",
     title:
-      "Finding USD 100K in Marketing Waste with Incrementality Testing",
+      "Saving $25K a Month with Marketing Incrementality Testing",
     date: "2026-05-10",
     summary:
-      "How incrementality A/B tests across TikTok, Meta, and Google at Careem surfaced potential annualized marketing burn reduction of USD 100,000.",
+      "How incrementality A/B tests across TikTok, Meta, and Google at Careem saved $25,000 a month and cut customer acquisition cost by 8%.",
     tags: ["Analytics", "A/B Testing", "Marketing", "Growth"],
     author: "Aditya Sinha",
     content: `Marketing teams often optimize to last-click metrics. That tells you what happened, not what would have happened anyway. Incrementality testing closes that gap — and at Careem it pointed to real savings.
@@ -429,7 +435,7 @@ Incrementality A/B tests designed to isolate true marketing lift — holding out
 
 ## The finding
 
-The work identified a **potential annualized burn reduction of USD 100,000** — spend that was not delivering incremental return at the margin.
+The work isolated non-incremental spend and restructured the channel mix, saving **$25,000 a month** and cutting customer acquisition cost by **8%** without volume loss.
 
 ## Why it matters
 
@@ -444,11 +450,11 @@ Incrementality is unglamorous compared to creative optimization, but it is where
       "What due diligence and integration work looked like across 10+ acquisitions with 800Cr+ combined deal value at Good Glamm Group.",
     tags: ["M&A", "Due Diligence", "D2C", "Analytics"],
     author: "Aditya Sinha",
-    content: `Good Glamm Group was a PE-backed D2C roll-up that scaled to 1,000Cr+ GMV, backed by investors including Accel, Prosus, and Warburg Pincus. Growth was not only organic — it came through acquisitions.
+    content: `Good Glamm Group was a $1.2Bn PE-backed D2C roll-up, backed by investors including Accel, Prosus, and Warburg Pincus. Growth was not only organic — it came through acquisitions.
 
 ## The analytics role in M&A
 
-As a Business Analyst on the Growth team (Mar 2021 – Feb 2022), I worked alongside VC/PE teams on deal work: structuring, due diligence, and post-close integration. Across that period we supported **10+ acquisitions with 800Cr+ in combined deal value**.
+Working in growth analytics, I worked alongside VC/PE teams on deal work: structuring, due diligence, and post-close integration. Across that period we supported **10+ acquisitions with 800Cr+ in combined deal value**.
 
 ## What that actually involved
 
@@ -468,7 +474,7 @@ M&A in consumer is often sold on brand; it is won or lost on data. The deals tha
       "How investment banking analysis at Goldman Sachs — 75+ investor materials per quarter and automated deal reporting — shaped a career in GTM, pricing, and applied AI.",
     tags: ["Career", "M&A", "Analytics", "Finance"],
     author: "Aditya Sinha",
-    content: `I started at Goldman Sachs as an Investment Banking Analyst (Apr 2019 – Feb 2020), working across Bengaluru and New York on live M&A and capital-markets mandates.
+    content: `I started at Goldman Sachs as an Investment Banking Analyst (Mar 2019 – Mar 2020), working from Bengaluru on live M&A and capital-markets mandates.
 
 ## What IB taught me about commercial work
 
@@ -478,7 +484,7 @@ M&A in consumer is often sold on brand; it is won or lost on data. The deals tha
 
 ## The through-line
 
-The skill was never "banking" for its own sake. It was rigorous commercial analysis under time pressure — the same muscle applied later to pricing experiments, GTM redesign, and ML guardrails at a 1,000Cr+ GMV D2C business.
+The skill was never "banking" for its own sake. It was rigorous commercial analysis under time pressure — the same muscle applied later to pricing experiments, GTM redesign, and ML guardrails at a $1.2Bn D2C business.
 
 Data is the weapon, not the job title. The transition from Goldman and J.P. Morgan to Good Glamm and Careem was a shift in industry, not in what the work required: make commercial decisions faster and better than the competition.`,
   },

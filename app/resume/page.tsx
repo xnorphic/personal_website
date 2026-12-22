@@ -5,15 +5,16 @@ import ScrollReveal from "@/components/ScrollReveal";
 import { EXPERIENCE, EDUCATION, SITE } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Resume — Work Experience & Education",
+  title: "Resume — Airtel, Careem, Good Glamm, Goldman Sachs",
   description:
-    "Resume of Aditya Sinha: Digital Analytics Manager at Careem, Head of Analytics at Good Glamm Group, J.P. Morgan, Goldman Sachs. MBA (NMIMS), B.Tech (DTU). Download CV.",
+    "Resume of Aditya Sinha: GM Customer Lifecycle Management at Airtel, previously Careem, Good Glamm Group, J.P. Morgan and Goldman Sachs.",
   alternates: { canonical: "/resume" },
   openGraph: {
     title: "Aditya Sinha — Resume",
     description:
-      "7 years across Goldman Sachs, J.P. Morgan, Good Glamm Group, and Careem. GTM, pricing, applied AI, and revenue analytics.",
+      "Airtel, Careem, Good Glamm Group, J.P. Morgan and Goldman Sachs. Growth analytics and customer lifecycle management.",
     url: "/resume",
+    images: [SITE.ogImage],
   },
 };
 
@@ -26,8 +27,7 @@ export default function ResumePage() {
             <div className="text-center space-y-4">
               <h1 className="text-5xl font-bold">Aditya Sinha</h1>
               <p className="text-lg text-gray-600 dark:text-gray-400">
-                AI, Analytics &amp; Commercial Strategy Leader · Experience &amp;
-                Education
+                {`${SITE.headline} · Experience & Education`}
               </p>
               <hr className="mt-8 border-gray-200 dark:border-slate-700" />
             </div>
@@ -38,21 +38,17 @@ export default function ResumePage() {
               <h2 className="text-2xl font-semibold mb-4">Career Summary</h2>
               <div className="flex flex-col sm:flex-row items-center gap-8">
                 <p className="flex-1 leading-relaxed text-gray-700 dark:text-gray-300">
-                  I started at Goldman Sachs structuring M&amp;A transactions —
-                  now I build the AI and commercial systems that move revenue.
-                  Across 7 years at Tier-1 finance (Goldman Sachs, J.P. Morgan)
-                  and high-growth consumer tech (Good Glamm Group, Careem), I
-                  work at the intersection of applied AI, pricing science, and
-                  GTM execution: +15% YoY revenue growth, ₹13Cr/month in
-                  ML-driven logistics savings, 35% lower discount dependency
-                  through dynamic pricing, and in-house LLM agents that lifted
-                  NPS. Data is my weapon, not my job title — I use machine
-                  learning, pricing models, and AI-led systems to make commercial
-                  decisions faster and better than the competition.
+                  I started in investment banking at Goldman Sachs and risk at
+                  J.P. Morgan, then built growth analytics at Good Glamm Group and
+                  Careem. Today I lead Customer Lifecycle Management at Airtel. My
+                  work sits where applied ML, personalisation and commercial
+                  judgement meet: 15% YoY revenue growth, $1.5M a month in
+                  logistics savings and 35% lower discount dependency at Good
+                  Glamm Group.
                 </p>
                 <Image
                   src={SITE.headshot}
-                  alt="Aditya Sinha — AI, analytics and commercial strategy leader"
+                  alt="Aditya Sinha — growth analytics and customer lifecycle management leader"
                   width={176}
                   height={208}
                   className="w-44 h-52 rounded-2xl object-cover"

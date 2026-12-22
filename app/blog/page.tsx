@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     description:
       "Field notes on AI, pricing, and commercial analytics — plus academic product case studies on retention, growth, and user adoption.",
     url: "/blog",
+    images: ["/og-image.png"],
     type: "website",
   },
 };
@@ -116,7 +117,7 @@ export default function BlogIndexPage() {
         <section id="writing">
           <h2 className="text-2xl font-bold mb-2">Professional Writing</h2>
           <p className="text-gray-600 dark:text-gray-400 mb-8 text-sm">
-            Drawn from roles at Good Glamm Group, Careem, Goldman Sachs, and J.P. Morgan.
+            Drawn from roles at Careem, Good Glamm Group, Goldman Sachs, and J.P. Morgan.
           </p>
           <PostList posts={writing} />
         </section>
