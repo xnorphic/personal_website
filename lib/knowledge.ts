@@ -107,14 +107,14 @@ export type QA = { keywords: string[]; answer: string };
 // Rule-based fallback — first person, facts from RESUME_CONTEXT, persona tone.
 export const FALLBACK_QA: QA[] = [
   {
-    keywords: ["who", "about", "yourself", "bio", "summary", "background"],
-    answer:
-      "I'm Aditya. I lead Customer Lifecycle Management at Airtel, after growth analytics roles at Careem and Good Glamm Group, and finance roles at J.P. Morgan and Goldman Sachs.",
-  },
-  {
     keywords: ["airtel", "current", "now", "present", "latest job", "clm", "lifecycle", "personalisation"],
     answer:
       "I'm GM, Customer Lifecycle Management at Airtel since Jul 2026. The work covers north star metrics, ML recommendations, real-time personalisation and churn intervention.",
+  },
+  {
+    keywords: ["who", "about", "yourself", "bio", "summary", "background"],
+    answer:
+      "I'm Aditya. I lead Customer Lifecycle Management at Airtel, after growth analytics roles at Careem and Good Glamm Group, and finance roles at J.P. Morgan and Goldman Sachs.",
   },
   {
     keywords: ["careem", "incrementality", "marketing", "cac", "tiktok", "google", "meta"],
@@ -172,7 +172,7 @@ export const FALLBACK_QA: QA[] = [
       "SQL, Python, Power BI, Looker Studio, Tableau, Databricks and Excel, plus lifecycle analytics, experimentation and financial modeling.",
   },
   {
-    keywords: ["education", "mba", "btech", "nmims", "dtu", "degree"],
+    keywords: ["education", "study", "studied", "college", "mba", "btech", "nmims", "dtu", "degree"],
     answer:
       "MBA Finance from NMIMS Mumbai (2017–2019). B.Tech Electrical Engineering from Delhi Technological University (2012–2016).",
   },
