@@ -16,6 +16,7 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
+  verification: { google: "GEQruteryUxlx-z_gClkm8En1aC_tqOZfO3qDcKtcUk" },
   metadataBase: new URL(SITE.url),
   title: {
     default: SITE.title,
