@@ -1,7 +1,6 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import Link from "next/link";
 import { SITE } from "@/lib/content";
 import { FAQ_TABS, TEASER_LINES } from "@/lib/chatbot-faq";
 
@@ -207,7 +206,7 @@ export default function Chatbot() {
             </div>
           </div>
 
-          <Link
+          <a
             href={SITE.cv}
             download
             className="chatbot-cv-btn"
@@ -228,7 +227,7 @@ export default function Chatbot() {
               />
             </svg>
             Download CV
-          </Link>
+          </a>
         </div>
 
         <div className="chatbot-tabs" role="tablist" aria-label="Question categories">
