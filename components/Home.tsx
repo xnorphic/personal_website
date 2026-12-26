@@ -146,7 +146,9 @@ export default function Home() {
               </p>
               <div>
                 <h3 className={i === 0 ? "text-2xl font-bold tracking-tight sm:text-3xl" : "text-lg font-bold tracking-tight"}>
-                  {p.title}
+                  <Link href={`/projects/${p.slug}`} className="underline-offset-4 hover:underline">
+                    {p.title}
+                  </Link>
                 </h3>
                 <p className={`mt-2 leading-relaxed ${i === 0 ? "text-lg" : "text-sm text-muted"}`}>{p.description}</p>
               </div>
@@ -154,7 +156,15 @@ export default function Home() {
           ))}
         </div>
         <p className="mt-6 text-muted">
-          Also: {others.map((p) => p.title).join(", ")}.{" "}
+          Also:{" "}
+          {others.map((p, i) => (
+            <span key={p.slug}>
+              <Link href={`/projects/${p.slug}`} className="inline-block py-1 underline underline-offset-4 hover:text-ink">
+                {p.title}
+              </Link>
+              {i < others.length - 1 ? ", " : ". "}
+            </span>
+          ))}
           <Link href="/projects" className={moreLink}>
             View all projects
           </Link>

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { BLOG_POSTS, SITE } from "@/lib/content";
+import { BLOG_POSTS, PROJECTS, SITE } from "@/lib/content";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -18,5 +18,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(p.date),
   }));
 
-  return [...staticRoutes, ...blogRoutes];
+  const projectRoutes: MetadataRoute.Sitemap = PROJECTS.map((p) => ({
+    url: `${SITE.url}/projects/${p.slug}`,
+    changeFrequency: "yearly",
+    priority: 0.7,
+    lastModified: now,
+  }));
+
+  return [...staticRoutes, ...projectRoutes, ...blogRoutes];
 }

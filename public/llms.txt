@@ -76,3 +76,12 @@ Customer Lifecycle Management, Growth Analytics, Personalisation, Pricing Strate
 - /projects — Project portfolio
 - /blog — Articles
 - /contact — Contact details
+
+## Project pages
+
+- /projects/ai-dynamic-pricing
+- /projects/ml-inventory-placement
+- /projects/llm-support-agents
+- /projects/ai-creative-intelligence
+- /projects/incrementality-testing
+- /projects/executive-analytics-suite

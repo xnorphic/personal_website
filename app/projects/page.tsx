@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import PageShell from "@/components/PageShell";
 import { PROJECTS, SITE } from "@/lib/content";
 
@@ -29,7 +30,11 @@ export default function ProjectsPage() {
               key={p.slug}
               className="flex flex-col rounded-2xl border border-line p-6 bg-surface"
             >
-              <h2 className="text-xl font-semibold mb-3">{p.title}</h2>
+              <h2 className="text-xl font-semibold mb-3">
+                <Link href={`/projects/${p.slug}`} className="hover:text-link underline-offset-4 hover:underline">
+                  {p.title}
+                </Link>
+              </h2>
               <p className="text-muted mb-4 flex-1">
                 {p.description}
               </p>
