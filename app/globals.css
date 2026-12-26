@@ -654,3 +654,26 @@ body {
 .chatbot-close-btn {
   color: #fff;
 }
+
+/* Compact teaser. */
+.chatbot-teaser {
+  width: min(220px, calc(100vw - 48px));
+  box-shadow: 4px 4px 0 #ff8a1f;
+}
+.chatbot-teaser-bar {
+  font-size: 0.68rem;
+  padding-left: 8px;
+}
+.chatbot-teaser-dismiss {
+  height: 24px;
+}
+.chatbot-teaser p {
+  padding: 0.45rem 0.6rem 0.4rem;
+  font-size: 0.74rem;
+  line-height: 1.35;
+}
+.chatbot-teaser-cta {
+  margin: 0 0.6rem 0.55rem;
+  padding: 0.25rem 0.55rem;
+  font-size: 0.7rem;
+}

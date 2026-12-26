@@ -95,9 +95,7 @@ export default function Chatbot() {
   // Teaser bubble after a short delay
   useEffect(() => {
     if (sessionStorage.getItem(TEASER_DISMISSED_KEY)) return;
-    // Wait longer on phones so the bubble does not cover the hero straight away.
-    const delay = window.matchMedia("(max-width: 640px)").matches ? 9000 : 2200;
-    const timer = setTimeout(() => setTeaserVisible(true), delay);
+    const timer = setTimeout(() => setTeaserVisible(true), 3500);
     return () => clearTimeout(timer);
   }, []);
 
