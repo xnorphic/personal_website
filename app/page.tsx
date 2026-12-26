@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import HomeClient from "@/components/HomeClient";
+import Home from "@/components/Home";
 import { buildHomeMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildHomeMetadata();
 
 export default function Page() {
-  return <HomeClient />;
+  return <Home />;
 }

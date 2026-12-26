@@ -49,6 +49,6 @@ export const FAQ_TABS: FaqTab[] = [
 export const TEASER_LINES = [
   "Yes, it's a chatbot. No, I won't pretend to be sentient. I just read his CV so you don't have to.",
   "Ask me anything basic. I'm basically his LinkedIn, but with fewer humble brags.",
-  "Scroll, scroll, scroll… fine, I'll help. I know his resume better than most recruiters.",
+  "Scroll, scroll, scroll... fine, I'll help. I know his resume better than most recruiters.",
   "Powered by AI (probably). Grounded in facts (definitely). Sarcasm (included free).",
 ];

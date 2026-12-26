@@ -6,9 +6,9 @@ export default function PageShell({
   children: React.ReactNode;
 }) {
   return (
-    <div className="min-h-screen bg-white text-gray-900 transition-colors dark:bg-slate-950 dark:text-gray-100">
+    <div className="min-h-screen bg-bg text-ink">
       <SiteHeader />
-      {children}
+      <main>{children}</main>
     </div>
   );
 }

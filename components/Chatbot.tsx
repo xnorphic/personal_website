@@ -18,7 +18,7 @@ type ApiStatus = {
 const GREETING: Message = {
   role: "assistant",
   content:
-    "Hey — I'm Aditya. Ask me about my work, projects, or how I actually operate. Pick a tab below or just type.",
+    "Hey, I'm Aditya. Ask me about my work, projects, or how I actually operate. Pick a tab below or just type.",
 };
 
 const TEASER_DISMISSED_KEY = "chatbot-teaser-dismissed";
@@ -74,10 +74,12 @@ export default function Chatbot() {
   }, []);
 
   useEffect(() => {
+    // Only check the AI status while the panel is open.
+    if (!open) return;
     fetchStatus();
     const interval = setInterval(fetchStatus, 60_000);
     return () => clearInterval(interval);
-  }, [fetchStatus]);
+  }, [fetchStatus, open]);
 
   useEffect(() => {
     messagesRef.current?.scrollTo({
@@ -93,7 +95,9 @@ export default function Chatbot() {
   // Teaser bubble after a short delay
   useEffect(() => {
     if (sessionStorage.getItem(TEASER_DISMISSED_KEY)) return;
-    const timer = setTimeout(() => setTeaserVisible(true), 2200);
+    // Wait longer on phones so the bubble does not cover the hero straight away.
+    const delay = window.matchMedia("(max-width: 640px)").matches ? 9000 : 2200;
+    const timer = setTimeout(() => setTeaserVisible(true), delay);
     return () => clearTimeout(timer);
   }, []);
 
@@ -157,14 +161,17 @@ export default function Chatbot() {
     <div className="chatbot-widget">
       {teaserVisible && !open && (
         <div className="chatbot-teaser" role="status">
-          <button
-            type="button"
-            className="chatbot-teaser-dismiss"
-            onClick={dismissTeaser}
-            aria-label="Dismiss message"
-          >
-            ✕
-          </button>
+          <div className="chatbot-teaser-bar">
+            <span>AdityaBot</span>
+            <button
+              type="button"
+              className="chatbot-teaser-dismiss"
+              onClick={dismissTeaser}
+              aria-label="Dismiss message"
+            >
+              ✕
+            </button>
+          </div>
           <p>{teaserLine}</p>
           <button
             type="button"
@@ -174,12 +181,12 @@ export default function Chatbot() {
               setOpen(true);
             }}
           >
-            Fine, ask away →
+            Fine, ask away
           </button>
         </div>
       )}
 
-      <div className={`chatbot-container ${open ? "active" : ""}`}>
+      <div className={`chatbot-container ${open ? "active" : ""}`} inert={!open}>
         <div className="chatbot-header">
           <button
             className="chatbot-close-btn"
@@ -312,7 +319,12 @@ export default function Chatbot() {
         }}
         aria-label={open ? "Close chat" : "Open chat"}
       >
-        {open ? "✕" : "💬"}
+        {open ? (
+          "✕"
+        ) : (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src="/pixel-head.svg" alt="" width={40} height={38} />
+        )}
       </button>
     </div>
   );

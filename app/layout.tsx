@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist } from "next/font/google";
 import "./globals.css";
 import {
   buildPersonJsonLd,
@@ -12,11 +12,6 @@ import ThemeProvider from "@/components/ThemeProvider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
   subsets: ["latin"],
 });
 
@@ -51,10 +46,10 @@ export default function RootLayout({
   return (
     <html
       lang="en-IN"
-      className={`${geistSans.variable} ${geistMono.variable}`}
+      className={geistSans.variable}
       suppressHydrationWarning
     >
-      <body className="antialiased bg-white text-gray-900 dark:bg-slate-950 dark:text-gray-100 transition-colors">
+      <body className="antialiased bg-bg text-ink">
         <ThemeProvider>
           <script
             type="application/ld+json"

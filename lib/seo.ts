@@ -46,7 +46,7 @@ export function buildPersonJsonLd() {
     "@id": `${SITE.url}/#person`,
     name: SITE.name,
     url: SITE.url,
-    image: `${SITE.url}${SITE.headshot}`,
+    image: `${SITE.url}${SITE.avatar}`,
     email: `mailto:${SITE.email}`,
     telephone: SITE.phone,
     jobTitle: SITE.jobTitle,

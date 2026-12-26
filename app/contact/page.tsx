@@ -19,16 +19,16 @@ export default function ContactPage() {
     <PageShell>
       <div className="max-w-2xl mx-auto px-4 py-16">
         <h1 className="text-4xl font-bold mb-2">Contact</h1>
-        <p className="text-gray-600 dark:text-gray-400 mb-10">
+        <p className="text-muted mb-10">
           Have a question? The fastest way to reach me is by email or LinkedIn.
         </p>
 
         <div className="space-y-4">
           <a
             href={`mailto:${SITE.email}`}
-            className="flex items-center gap-4 rounded-xl border border-gray-200 dark:border-slate-700 p-5 hover:border-indigo-400 hover:shadow-sm transition-all dark:bg-slate-900/40"
+            className="flex items-center gap-4 rounded-2xl border border-line p-5 hover:border-cobalt hover:shadow-sm transition-all bg-surface"
           >
-            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-indigo-50 dark:bg-indigo-500/15 text-indigo-600 dark:text-indigo-300">
+            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-soft text-link">
               <svg
                 className="w-5 h-5"
                 fill="none"
@@ -45,7 +45,7 @@ export default function ContactPage() {
             </span>
             <div>
               <p className="font-semibold">Email</p>
-              <p className="text-gray-600 dark:text-gray-400 text-sm">
+              <p className="text-muted text-sm">
                 {SITE.email}
               </p>
             </div>
@@ -55,16 +55,16 @@ export default function ContactPage() {
             href={SITE.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-4 rounded-xl border border-gray-200 dark:border-slate-700 p-5 hover:border-teal-400 hover:shadow-sm transition-all dark:bg-slate-900/40"
+            className="flex items-center gap-4 rounded-2xl border border-line p-5 hover:border-cobalt hover:shadow-sm transition-all bg-surface"
           >
-            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-teal-50 dark:bg-teal-500/15 text-teal-600 dark:text-teal-300">
+            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-soft text-link">
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
               </svg>
             </span>
             <div>
               <p className="font-semibold">LinkedIn</p>
-              <p className="text-gray-600 dark:text-gray-400 text-sm">
+              <p className="text-muted text-sm">
                 in/adityasinha26
               </p>
             </div>
@@ -72,9 +72,9 @@ export default function ContactPage() {
 
           <a
             href={`tel:${SITE.phone}`}
-            className="flex items-center gap-4 rounded-xl border border-gray-200 dark:border-slate-700 p-5 hover:border-pink-400 hover:shadow-sm transition-all dark:bg-slate-900/40"
+            className="flex items-center gap-4 rounded-2xl border border-line p-5 hover:border-cobalt hover:shadow-sm transition-all bg-surface"
           >
-            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-pink-50 dark:bg-pink-500/15 text-pink-600 dark:text-pink-300">
+            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-soft text-link">
               <svg
                 className="w-5 h-5"
                 fill="none"
@@ -91,16 +91,15 @@ export default function ContactPage() {
             </span>
             <div>
               <p className="font-semibold">Phone</p>
-              <p className="text-gray-600 dark:text-gray-400 text-sm">
+              <p className="text-muted text-sm">
                 {SITE.phone}
               </p>
             </div>
           </a>
         </div>
 
-        <p className="text-gray-500 dark:text-gray-400 text-sm mt-10">
-          Based in {SITE.location}
-          worldwide.
+        <p className="text-muted text-sm mt-10">
+          Based in {SITE.location}.
         </p>
       </div>
     </PageShell>

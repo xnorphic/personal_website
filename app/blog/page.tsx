@@ -43,14 +43,14 @@ function PostList({
       {posts.map((post) => (
         <article
           key={post.slug}
-          className="border-b border-gray-100 dark:border-slate-800 pb-8 last:border-0"
+          className="border-b border-line pb-8 last:border-0"
         >
           {showSubcategory && post.subcategory && (
-            <p className="text-xs font-semibold uppercase tracking-wider text-indigo-600 dark:text-indigo-400 mb-1">
+            <p className="text-xs font-semibold uppercase tracking-wider text-link mb-1">
               {post.subcategory}
             </p>
           )}
-          <p className="text-xs text-gray-500 dark:text-gray-400 mb-2">
+          <p className="text-xs text-muted mb-2">
             <time dateTime={post.date}>
               {new Date(post.date).toLocaleDateString("en-US", {
                 year: "numeric",
@@ -59,17 +59,17 @@ function PostList({
               })}
             </time>
           </p>
-          <h2 className="text-2xl font-semibold hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors mb-2">
+          <h2 className="text-2xl font-semibold hover:text-link transition-colors mb-2">
             <Link href={`/blog/${post.slug}`}>{post.title}</Link>
           </h2>
-          <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-3">
+          <p className="text-muted leading-relaxed mb-3">
             {post.summary}
           </p>
           <div className="flex flex-wrap gap-2 mb-3">
             {post.tags.slice(0, 4).map((t) => (
               <span
                 key={t}
-                className="text-xs rounded-full bg-gray-100 dark:bg-slate-800 px-2.5 py-1 font-medium text-gray-700 dark:text-gray-300"
+                className="text-xs rounded-full bg-soft px-2.5 py-1 font-medium text-muted"
               >
                 {t}
               </span>
@@ -77,7 +77,7 @@ function PostList({
           </div>
           <Link
             href={`/blog/${post.slug}`}
-            className="text-sm font-medium text-indigo-600 dark:text-indigo-400 hover:underline"
+            className="text-sm font-medium text-link hover:underline"
           >
             Read case study →
           </Link>
@@ -99,7 +99,7 @@ export default function BlogIndexPage() {
       />
       <div className="max-w-3xl mx-auto px-4 py-12">
         <h1 className="text-4xl font-bold mb-2">Writing &amp; Product Case Studies</h1>
-        <p className="text-gray-600 dark:text-gray-400 mb-12">
+        <p className="text-muted mb-12">
           Field notes on applying AI, machine learning, and pricing science to real
           commercial problems — plus academic product case studies using JTBD, RICE,
           and first-principles frameworks.
@@ -107,16 +107,16 @@ export default function BlogIndexPage() {
 
         <section id="academic-projects" className="mb-16 scroll-mt-24">
           <h2 className="text-2xl font-bold mb-2">Academic Projects</h2>
-          <p className="text-gray-600 dark:text-gray-400 mb-8 text-sm">
-            Product management case studies — retention, engagement, ARPU, and user
-            adoption — with structured research methodology and projected outcomes.
+          <p className="text-muted mb-8 text-sm">
+            Product management case studies on retention, engagement, ARPU and user
+            adoption, with structured research methodology and projected outcomes.
           </p>
           <PostList posts={academic} showSubcategory />
         </section>
 
         <section id="writing">
           <h2 className="text-2xl font-bold mb-2">Professional Writing</h2>
-          <p className="text-gray-600 dark:text-gray-400 mb-8 text-sm">
+          <p className="text-muted mb-8 text-sm">
             Drawn from roles at Careem, Good Glamm Group, Goldman Sachs, and J.P. Morgan.
           </p>
           <PostList posts={writing} />

@@ -16,7 +16,7 @@ export const SITE = {
   phone: "+91-9711776696",
   linkedin: "https://www.linkedin.com/in/adityasinha26",
   location: "New Delhi, India",
-  headshot: "/headshot-on-white.png",
+  avatar: "/pixel-grad.png",
   ogImage: "/og-image.png",
   github: "https://github.com/xnorphic",
   cv: "/aditya-cv.pdf",
@@ -121,7 +121,7 @@ export const EXPERIENCE: Experience[] = [
   },
   {
     id: "jpmorgan",
-    title: "Analyst — CIO & Treasury",
+    title: "Analyst, CIO & Treasury",
     company: "J.P. Morgan",
     period: "Mar 2020 – Mar 2021",
     location: "Mumbai, India",
@@ -175,7 +175,7 @@ export const EDUCATION: Education[] = [
   {
     school: "SVKM's Narsee Monjee Institute of Management Studies (NMIMS)",
     degree:
-      "Master of Business Administration (MBA), Finance — graduate business education spanning corporate finance, strategy, and analytics.",
+      "Master of Business Administration (MBA), Finance: graduate business education spanning corporate finance, strategy, and analytics.",
     period: "2017 – 2019",
     tags: ["Finance", "Strategy", "Analytics"],
     content:
@@ -184,55 +184,53 @@ export const EDUCATION: Education[] = [
   {
     school: "Delhi Technological University (Delhi College of Engineering)",
     degree:
-      "Bachelor of Technology (B.Tech), Electrical Engineering — quantitative foundation in systems, control, and computation.",
+      "Bachelor of Technology (B.Tech), Electrical Engineering: quantitative foundation in systems, control, and computation.",
     period: "2012 – 2016",
     tags: ["Engineering", "Systems", "Quantitative"],
     content:
-      "B.Tech in Electrical Engineering. Coursework included Network Analysis, Linear Integrated Circuits, Control Systems, SCADA Systems, Econometrics, and Microprocessors — the quantitative grounding behind a data- and AI-driven career.",
+      "B.Tech in Electrical Engineering. Coursework included Network Analysis, Linear Integrated Circuits, Control Systems, SCADA Systems, Econometrics, and Microprocessors, the quantitative grounding behind a data- and AI-driven career.",
   },
 ];
-
-export type Accent = "indigo" | "pink" | "teal";
 
 export type Project = {
   title: string;
   description: string;
   tags: string[];
-  accent: Accent;
   slug: string;
+  /** Headline result, shown large on featured cards. */
+  metric?: { value: string; label: string };
 };
 
 export const PROJECTS: Project[] = [
   {
     title: "AI-Driven Dynamic Pricing Engine",
     description:
-      "Built an in-house dynamic pricing system from scratch — no third-party vendor — combining pricing science with data models. Cut discount dependency by 35% and expanded contribution margin (CM2) by 25% without trading off volume.",
+      "Built an in-house dynamic pricing system from scratch, with no third-party vendor, combining pricing science with data models. Cut discount dependency by 35% and expanded contribution margin (CM2) by 25% without trading off volume.",
     tags: ["Applied AI", "Pricing Science", "Python", "Revenue"],
-    accent: "indigo",
     slug: "ai-dynamic-pricing",
+    metric: { value: "35%", label: "lower discount dependency" },
   },
   {
     title: "ML-Driven Inventory Placement",
     description:
       "Redesigned multi-warehouse inventory placement using machine-learning guardrails, cutting shipment splits by 75% and removing $1.5M a month in logistics costs with zero additional headcount.",
     tags: ["Machine Learning", "Operations", "Supply Chain"],
-    accent: "pink",
     slug: "ml-inventory-placement",
+    metric: { value: "75%", label: "fewer shipment splits" },
   },
   {
     title: "In-House LLM Customer Support Agents",
     description:
       "Designed and rolled out in-house AI-powered (LLM) customer service agents that lifted NPS by 14% while improving service turnaround and containing support cost.",
     tags: ["LLM", "Generative AI", "NLP", "CX"],
-    accent: "teal",
     slug: "llm-support-agents",
+    metric: { value: "+14%", label: "NPS" },
   },
   {
     title: "AI Creative Intelligence Layer",
     description:
-      "Led a cross-functional team at Careem to architect an AI-led creative intelligence layer — automated pipelines that benchmark competitor ads and surface actionable data insights for growth.",
+      "Led a cross-functional team at Careem to architect an AI-led creative intelligence layer: automated pipelines that benchmark competitor ads and surface actionable data insights for growth.",
     tags: ["Applied AI", "Automation", "Growth"],
-    accent: "indigo",
     slug: "ai-creative-intelligence",
   },
   {
@@ -240,7 +238,6 @@ export const PROJECTS: Project[] = [
     description:
       "Designed incrementality A/B tests across TikTok, Meta, and Google to measure true marketing lift, saving $25K a month.",
     tags: ["Experimentation", "A/B Testing", "Analytics"],
-    accent: "pink",
     slug: "incrementality-testing",
   },
   {
@@ -248,7 +245,6 @@ export const PROJECTS: Project[] = [
     description:
       "Delivered 60+ dashboards across revenue, user, social, and product analytics, giving leadership real-time visibility and a single source of truth for decision-making.",
     tags: ["Data Analytics", "SQL", "BI Dashboards"],
-    accent: "teal",
     slug: "executive-analytics-suite",
   },
 ];
@@ -336,7 +332,7 @@ export const WRITING_POSTS: BlogPost[] = [
     title: "How AI-Driven Dynamic Pricing Cut Discount Dependency by 35%",
     date: "2026-04-02",
     summary:
-      "How an in-house, AI-driven dynamic pricing system reduced discount dependency by 35% and expanded contribution margin by 25% — without trading off volume.",
+      "How an in-house, AI-driven dynamic pricing system reduced discount dependency by 35% and expanded contribution margin by 25% without trading off volume.",
     tags: ["AI", "Pricing", "Machine Learning", "Revenue"],
     author: "Aditya Sinha",
     content: `Most consumer businesses are addicted to discounting. It is the fastest lever to hit a volume target and the slowest poison for margin. Every blanket discount trains customers to wait for the next one.
@@ -364,7 +360,7 @@ If you take one thing away: AI in commerce earns its keep when it is wired into 
     title: "Deploying In-House LLM Agents for Customer Support",
     date: "2026-02-05",
     summary:
-      "What it takes to put large language models into production for customer service — and how in-house AI agents lifted NPS by 14% without ballooning support costs.",
+      "What it takes to put large language models into production for customer service, and how in-house AI agents lifted NPS by 14% without ballooning support costs.",
     tags: ["LLM", "Generative AI", "AI", "Customer Experience"],
     author: "Aditya Sinha",
     content: `Customer support is where a lot of AI ambition meets reality. Demos are easy; a support agent that customers actually trust, that resolves issues, and that does not invent answers is hard. At Good Glamm Group we built in-house AI-powered (LLM) customer service agents and put them into production.
@@ -391,7 +387,7 @@ Generative AI is most valuable when it is pointed at a high-frequency, high-fric
     title: "Using Machine Learning to Cut Logistics Costs by $1.5M a Month",
     date: "2026-03-12",
     summary:
-      "A practical look at how ML-driven inventory placement reduced shipment splits by 75% across a multi-warehouse network — with zero additional headcount.",
+      "A practical look at how ML-driven inventory placement reduced shipment splits by 75% across a multi-warehouse network, with zero additional headcount.",
     tags: ["Machine Learning", "AI", "Supply Chain", "Analytics"],
     author: "Aditya Sinha",
     content: `When an order ships in three boxes from three warehouses instead of one box from one, the customer waits longer and the company pays more. Multiply that across a large D2C operation and "shipment splits" stops being an operational footnote and becomes a million-dollar monthly leak.
@@ -471,7 +467,7 @@ M&A in consumer is often sold on brand; it is won or lost on data. The deals tha
     title: "From Goldman Sachs M&A to Revenue Analytics Leadership",
     date: "2025-11-08",
     summary:
-      "How investment banking analysis at Goldman Sachs — 75+ investor materials per quarter and automated deal reporting — shaped a career in GTM, pricing, and applied AI.",
+      "How investment banking analysis at Goldman Sachs — 75+ investor materials per quarter and automated deal reporting, shaped a career in GTM, pricing, and applied AI.",
     tags: ["Career", "M&A", "Analytics", "Finance"],
     author: "Aditya Sinha",
     content: `I started at Goldman Sachs as an Investment Banking Analyst (Mar 2019 – Mar 2020), working from Bengaluru on live M&A and capital-markets mandates.
